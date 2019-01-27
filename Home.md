@@ -1,4 +1,3 @@
-Welcome to the Nootropics-List wiki!
 * /u/1RapaciousMF [ALCAR]+Energy
 * /u/1RapaciousMF [NALT]+Energy
 * /u/2sevak7 º[Lion´s Mane]=White Shapes When Closing Eyes
